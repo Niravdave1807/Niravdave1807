@@ -1,71 +1,65 @@
-✦ NIRAV DAVE
+Nirav Dave
+Aspiring Software Developer | Web Development
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,100:06B6D4&height=230&section=header&text=NIRAV%20DAVE&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=17&descAlignY=58" width="100%" />
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Nirav+Dave+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!;I+Love+Building+For+The+Web;Learning.+Building.+Growing.+%F0%9F%9A%80" />
-</p>
-
-<p align="center">
+<p align="left">
 <a href="https://github.com/Niravdave1807">
-<img src="https://img.shields.io/badge/GitHub-Niravdave1807-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Niravdave1807-181717?style=flat&logo=github" />
 </a>
 </p>
 
-◈ ABOUT ME
+I am an aspiring software developer passionate about building useful digital experiences and continuously improving my technical skills.
 
-Hey! I'm Nirav Dave, a passionate developer who loves exploring technology and creating digital experiences.
+I enjoy exploring new technologies, writing clean code, and developing projects that solve practical problems.
 
-💻 Interested in Web Development.
-🌱 Always learning something new.
-🚀 Building projects and improving my skills.
-🎯 Working towards becoming a Full Stack Developer.
-💡 Believe in creativity, consistency and problem-solving.
-◈ TECH STACK & TOOLS
+About Me
+Interested in Web Development and Software Development.
+Continuously learning programming and modern development tools.
+Building projects to strengthen practical knowledge.
+Focused on writing clean, maintainable code.
+Working towards becoming a Full Stack Developer.
+Technical Skills
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
+Languages & Web Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-◈ WHAT I'M WORKING ON
-Area	Focus
-🌐 Web Development	Building modern websites
-💻 Programming	Improving coding skills
-🚀 Projects	Creating practical applications
-📚 Learning	Exploring new technologies
-◈ FEATURED REPOSITORIES
+Development Tools
 
-<p align="center">
-<a href="https://github.com/Niravdave1807?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-◈ GITHUB PERFORMANCE
+Featured Projects
 
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=38BDF8" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=tokyonight&hide_border=true&title_color=22D3EE" />
+I believe practical projects are one of the best ways to demonstrate technical skills.
+
+Explore my repositories:
+
+View All Projects →
+
+For each featured project, I aim to provide:
+
+A clear project description.
+Technologies and tools used.
+Screenshots or a live demo.
+Installation and usage instructions.
+GitHub Statistics
+
+<p align="left">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=default&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=default&hide_border=true" />
 </p>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Niravdave1807&theme=tokyonight&hide_border=true&ring=22D3EE&fire=38BDF8" />
-</p>
+Connect With Me
 
-◈ LET'S CONNECT
-
-<p align="center">
+<p align="left">
 <a href="https://github.com/Niravdave1807">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
 </p>
 
 <p align="center">
-<b>✦ DREAM BIG. CODE SMART. BUILD SOMETHING AMAZING. ✦</b>
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,100:06B6D4&height=120&section=footer" width="100%" />
+<i>"Consistency, curiosity, and continuous improvement."</i>
 </p>

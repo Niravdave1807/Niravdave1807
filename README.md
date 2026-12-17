@@ -1,46 +1,55 @@
-👋 Hey, I'm Nirav Dave!
-💻 Aspiring Web Developer | 🌱 Lifelong Learner | 🚀 Tech Enthusiast
+Hi there, I'm Nirav Dave! 👋
+💻 Web Developer | Technology Enthusiast | Lifelong Learner
 
-Welcome to my GitHub profile! I'm passionate about technology, web development, and creating things that make a difference.
+Welcome to my GitHub profile! I'm passionate about web development, programming, and creating useful digital experiences.
 
-🙋‍♂️ About Me
-👨‍💻 I'm interested in Web Development.
-🌱 Currently learning and improving my programming skills.
-🚀 Exploring new technologies and building projects.
-🎯 My goal is to become a skilled Full Stack Developer.
-💡 I love learning new things and solving problems.
+👨‍💻 About Me
+🌱 Currently learning and improving my development skills.
+💻 Interested in building modern and responsive websites.
+🚀 Exploring new technologies and working on personal projects.
+🎯 Working towards becoming a Full Stack Developer.
+⚡ I believe in learning, building, and improving every day.
 🛠️ Technologies & Tools
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 </p>
 
-📊 GitHub Stats
+📌 Featured Projects
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+Here are some of my projects:
+
+🌐 Web Development Projects
+💡 Personal Coding Projects
+🚀 Experiments with New Technologies
+
+Explore all my repositories:
+
+View My Projects
+
+📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=github_dark&hide_border=true" width="48%" />
 </p>
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=tokyonight" alt="Top Languages" />
+🔥 GitHub Contribution Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Niravdave1807&theme=github-dark-blue&hide_border=true" />
 </p>
 
-🔥 GitHub Streak
+🤝 Connect With Me
 
-<p>
-<img src="https://streak-stats.demolab.com?user=Niravdave1807&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-🌐 Connect With Me
-
-<p>
+<p align="left">
 <a href="https://github.com/Niravdave1807">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
 
-💬 My Motto
+💫 My Philosophy
 
-"Keep Learning, Keep Building, Keep Growing!"
+"Great things are built one line of code at a time."
 
-⭐ Thanks for visiting my profile! Have a great day!
+⭐ Thanks for visiting my profile!

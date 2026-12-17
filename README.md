@@ -62,36 +62,7 @@ I'm passionate about technology, programming, and building modern web experience
 
 <h3 align="center">🔷 DREAM BIG. BUILD SMART. KEEP GROWING.</h3>
 
-<p align="center">Thanks for visiting my profile! ⭐</p>🟣 NIRAV DAVE
-
-<h3 align="center">⚡ DEVELOPER | CREATOR | TECH ENTHUSIAST</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Learning+%7C+Coding+%7C+Growing" />
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090014,50:581C87,100:A855F7&height=3" width="100%" />
-</p>
-
-👨‍💻 ABOUT ME
-
-Hey! I'm Nirav Dave, an aspiring Web Developer passionate about creating modern digital experiences.
-
-💻 Interested in Web Development.
-🌱 Always learning new technologies.
-🚀 Building projects and improving my skills.
-🎯 Working towards becoming a Full Stack Developer.
-⚡ Turning creative ideas into code.
-💜 TECH STACK
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
-</p>
-
-🚀 MY PROJECTS
-
-Explore my coding journey and projects:
+<p align="center">Thanks for visiting my profile! ⭐</p>
 
 <p align="center">
 <a href="https://github.com/Niravdave1807?tab=repositories">

@@ -1,52 +1,101 @@
-👋 Hi, I'm Nirav Dave
-💻 Aspiring Frontend Developer | HTML | CSS | Learning JavaScript
+<!-- PROFILE HEADER -->
 
-Welcome to my GitHub profile! 👋
+<div align="center">
 
-I'm an aspiring Frontend Developer passionate about creating clean, responsive, and user-friendly websites. I enjoy learning new technologies and building projects that improve my development skills.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=NIRAV%20DAVE&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ASPIRING%20FRONTEND%20DEVELOPER&descAlignY=58&descSize=17" width="100%" />
 
-🚀 About Me
-🌱 Currently learning JavaScript
-💻 Skilled in HTML5 and CSS3
-🎨 Interested in Responsive Web Design and UI Development
-🔨 Building real-world web development projects
-🎯 Working towards becoming a Professional Frontend Developer
-📚 Always excited to learn and explore new technologies
-🛠️ Tech Stack
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Creative+Frontend+Developer;HTML+%7C+CSS+%7C+Learning+JavaScript;Building+Modern+Web+Experiences" />
 
-Currently Working With:
+<br/>
 
-!HTML5 !CSS3
+Turning ideas into beautiful digital experiences.
 
-Currently Learning:
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 
-!JavaScript
+</div>
 
-Tools:
+✦ ABOUT ME
+yaml
+Name: Nirav Dave
+Role: Aspiring Frontend Developer
+Currently Learning: JavaScript
+Skills:
+  - HTML5
+  - CSS3
+  - Responsive Web Design
+Interests:
+  - Modern UI Design
+  - Frontend Development
+  - Creative Web Experiences
+Goal: Become a Professional Frontend Developer
 
-!Git !GitHub !VS Code
 
-📂 My Projects
+I am passionate about designing and developing modern, responsive, and user-friendly websites.
 
-Here are some of my web development projects:
+I love exploring creative designs, learning new technologies, and turning ideas into functional web experiences.
 
-🌐 Web Development Projects – Responsive websites using HTML and CSS.
-🎨 UI Design Projects – Practicing modern layouts and styling.
-💻 Frontend Projects – Improving my frontend development skills.
+✦ TECH STACK
 
-Check out my repositories for more!
+<div align="center">
 
-👉 Explore My Repositories
+Currently Working With
 
-📈 My GitHub Journey
+<img src="https://skillicons.dev/icons?i=html,css" />
 
-!GitHub Stats
+Currently Learning
 
-!Top Languages
+<img src="https://skillicons.dev/icons?i=js" />
 
-🤝 Connect With Me
-🐙 GitHub: @Niravdave1807
-💼 LinkedIn: Add your LinkedIn profile URL here
-💡 "Learning Every Day, Building Every Day, Growing Every Day."
+Development Tools
 
-⭐ Thanks for visiting my profile!
+<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+
+</div>
+
+✦ FEATURED PROJECTS
+
+<div align="center">
+
+Project	Description	Technology
+🌐 Personal Portfolio	My personal developer portfolio	HTML, CSS
+🛍️ E-commerce UI	Modern shopping website design	HTML, CSS
+🍔 Restaurant Website	Responsive restaurant landing page	HTML, CSS
+✅ To-Do App	Task management application	HTML, CSS, JS
+
+</div>
+
+Project links will be added as these projects are completed.
+
+✦ GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Niravdave1807&theme=tokyonight&hide_border=true&border_radius=12" />
+
+</div>
+
+✦ MY CURRENT FOCUS
+Building responsive websites.
+Improving HTML and CSS skills.
+Learning JavaScript.
+Creating real-world frontend projects.
+Developing my personal portfolio.
+✦ LET'S CONNECT
+
+<div align="center">
+
+Have an idea or opportunity? Let's connect!
+
+![GitHub](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer" width="100%" />
+
+"Dream. Design. Develop. Repeat." ✨
+
+</div>

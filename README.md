@@ -1,55 +1,41 @@
-Hi there, I'm Nirav Dave! 👋
-💻 Web Developer | Technology Enthusiast | Lifelong Learner
+🟣 NIRAV DAVE
 
-Welcome to my GitHub profile! I'm passionate about web development, programming, and creating useful digital experiences.
+<h3 align="center">⚡ DEVELOPER | CREATOR | TECH ENTHUSIAST</h3>
 
-👨‍💻 About Me
-🌱 Currently learning and improving my development skills.
-💻 Interested in building modern and responsive websites.
-🚀 Exploring new technologies and working on personal projects.
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Ideas+Into+Reality;Learning+%7C+Coding+%7C+Growing" />
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090014,50:581C87,100:A855F7&height=3" width="100%" />
+</p>
+
+👨‍💻 ABOUT ME
+
+Hey! I'm Nirav Dave, an aspiring Web Developer passionate about creating modern digital experiences.
+
+💻 Interested in Web Development.
+🌱 Always learning new technologies.
+🚀 Building projects and improving my skills.
 🎯 Working towards becoming a Full Stack Developer.
-⚡ I believe in learning, building, and improving every day.
-🛠️ Technologies & Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</p>
-
-📌 Featured Projects
-
-Here are some of my projects:
-
-🌐 Web Development Projects
-💡 Personal Coding Projects
-🚀 Experiments with New Technologies
-
-Explore all my repositories:
-
-View My Projects
-
-📊 GitHub Statistics
+⚡ Turning creative ideas into code.
+💜 TECH STACK
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
 </p>
 
-🔥 GitHub Contribution Streak
+🚀 MY PROJECTS
+
+Explore my coding journey and projects:
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Niravdave1807&theme=github-dark-blue&hide_border=true" />
-</p>
-
-🤝 Connect With Me
-
-<p align="left">
-<a href="https://github.com/Niravdave1807">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/Niravdave1807?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-9333EA?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
 
-💫 My Philosophy
+📊 GITHUB ANALYTICS
 
-"Great things are built one line of code at a time."
-
-⭐ Thanks for visiting my profile!
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=midnight

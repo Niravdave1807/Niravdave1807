@@ -1,101 +1,108 @@
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=NIRAV%20DAVE&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ASPIRING%20FRONTEND%20DEVELOPER&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=NIRAV%20DAVE&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ASPIRING%20FRONTEND%20DEVELOPER&descAlignY=60&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Creative+Frontend+Developer;HTML+%7C+CSS+%7C+Learning+JavaScript;Building+Modern+Web+Experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Frontend+Developer+In+Progress;HTML+%7C+CSS+%7C+JavaScript;Building+Beautiful+Web+Experiences" />
 
 <br/>
 
-Turning ideas into beautiful digital experiences.
+✨ Dream. Design. Develop.
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Profile Views](https://komarev.com/ghpvc/?username=Niravdave1807&style=for-the-badge&color=00d4ff)
 
 </div>
 
-✦ ABOUT ME
-yaml
-Name: Nirav Dave
-Role: Aspiring Frontend Developer
-Currently Learning: JavaScript
-Skills:
-  - HTML5
-  - CSS3
-  - Responsive Web Design
-Interests:
-  - Modern UI Design
-  - Frontend Development
-  - Creative Web Experiences
-Goal: Become a Professional Frontend Developer
+<h2 align="center">🌌 ABOUT ME</h2>
 
+<p align="center">
+Hello! I'm <b>Nirav Dave</b>, an aspiring Frontend Developer passionate about creating modern, responsive and beautiful websites.
+</p>
 
-I am passionate about designing and developing modern, responsive, and user-friendly websites.
+<p align="center">
+I enjoy learning new technologies, exploring UI designs and building creative digital experiences.
+</p>
 
-I love exploring creative designs, learning new technologies, and turning ideas into functional web experiences.
-
-✦ TECH STACK
+<h2 align="center">⚡ TECH STACK</h2>
 
 <div align="center">
-
-Currently Working With
 
 <img src="https://skillicons.dev/icons?i=html,css" />
 
-Currently Learning
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=js" />
+<img src="https://skillicons.dev/icons?i=js,vscode,git,github" />
 
-Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+<p><i>JavaScript – Currently Learning</i></p>
 
 </div>
 
-✦ FEATURED PROJECTS
+<h2 align="center">🚀 MY PROJECTS</h2>
 
 <div align="center">
 
-Project	Description	Technology
-🌐 Personal Portfolio	My personal developer portfolio	HTML, CSS
-🛍️ E-commerce UI	Modern shopping website design	HTML, CSS
-🍔 Restaurant Website	Responsive restaurant landing page	HTML, CSS
-✅ To-Do App	Task management application	HTML, CSS, JS
+<a href="https://github.com/Niravdave1807">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Niravdave1807&repo=niravdave-webdeveloper&theme=tokyonight&hide_border=true" />
+</a>
 
 </div>
 
-Project links will be added as these projects are completed.
-
-✦ GITHUB STATISTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Niravdave1807&theme=tokyonight&hide_border=true&border_radius=12" />
+💻 Project Ideas	🛠️ Technologies
+Personal Portfolio	HTML, CSS
+E-commerce Website	HTML, CSS
+Restaurant Website	HTML, CSS
+To-Do Application	HTML, CSS, JavaScript
 
 </div>
 
-✦ MY CURRENT FOCUS
-Building responsive websites.
-Improving HTML and CSS skills.
-Learning JavaScript.
-Creating real-world frontend projects.
-Developing my personal portfolio.
-✦ LET'S CONNECT
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-Have an idea or opportunity? Let's connect!
-
-![GitHub](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer" width="100%" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
 
-"Dream. Design. Develop. Repeat." ✨
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Niravdave1807&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+
+</div>
+
+<h2 align="center">🎯 CURRENT GOALS</h2>
+
+<div align="center">
+
+Status	Goal
+✅	Learning HTML5
+✅	Learning CSS3
+🔄	Learning JavaScript
+🎯	Building Portfolio Website
+🎯	Becoming a Frontend Developer
+
+</div>
+
+<h2 align="center">🤝 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/Niravdave1807">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<br/><br/>
+
+💙 Thanks for visiting my profile!
+
+"Great things are built one line of code at a time."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=120&section=footer" width="100%" />
 
 </div>

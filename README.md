@@ -1,58 +1,23 @@
-Nirav Dave
-Aspiring Software Developer | Web Development
+✦ Hi, I'm Nirav Dave
 
-<p align="left">
-<a href="https://github.com/Niravdave1807">
-<img src="https://img.shields.io/badge/GitHub-Niravdave1807-181717?style=flat&logo=github" />
-</a>
+<h3 align="center">Frontend Developer | Creative Thinker | Tech Enthusiast</h3>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:38BDF8&height=180&section=header&text=NIRAV%20DAVE&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Turning%20Ideas%20Into%20Digital%20Experiences&descSize=15&descAlignY=60" width="100%" />
 </p>
 
-I am an aspiring software developer passionate about building useful digital experiences and continuously improving my technical skills.
-
-I enjoy exploring new technologies, writing clean code, and developing projects that solve practical problems.
-
-About Me
-Interested in Web Development and Software Development.
-Continuously learning programming and modern development tools.
-Building projects to strengthen practical knowledge.
-Focused on writing clean, maintainable code.
-Working towards becoming a Full Stack Developer.
-Technical Skills
-
-Languages & Web Technologies
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Frontend+Developer;Learning+%7C+Building+%7C+Growing" />
 </p>
 
-Development Tools
+👨‍💻 About Me
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+Hello! I'm Nirav Dave, an aspiring Frontend Developer who enjoys creating modern, responsive and user-friendly websites.
 
-Featured Projects
-
-I believe practical projects are one of the best ways to demonstrate technical skills.
-
-Explore my repositories:
-
-View All Projects →
-
-For each featured project, I aim to provide:
-
-A clear project description.
-Technologies and tools used.
-Screenshots or a live demo.
-Installation and usage instructions.
-GitHub Statistics
-
-<p align="left">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niravdave1807&show_icons=true&theme=default&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niravdave1807&layout=compact&theme=default&hide_border=true" />
-</p>
-
-Connect With Me
+🌱 Currently learning HTML, CSS & JavaScript.
+💻 Passionate about frontend development.
+🚀 Building projects to improve my practical skills.
+🎯 Looking for opportunities as
 
 <p align="left">
 <a href="https://github.com/Niravdave1807">
